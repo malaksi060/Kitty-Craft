@@ -2,7 +2,7 @@
 
 Proyecto Intermodular I, 1º ASIR.
 
-Equipo: Aixa Soto, Malak Sadaoui y Paula Pliego.
+Equipo: Aixa Soto y Malak Sadaoui 
 
 ## Elevator Pitch
 
